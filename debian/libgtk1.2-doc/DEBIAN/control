@@ -1,0 +1,19 @@
+Package: libgtk1.2-doc
+Source: gtk+1.2
+Version: 1.2.10-18
+Architecture: all
+Maintainer: Akira TAGOH <tagoh@debian.org>
+Installed-Size: 2557
+Pre-Depends: dpkg (>= 1.6.8)
+Suggests: devhelp-book-gtk
+Conflicts: libgtk-dev (<< 1:0.99.4), libgtk-doc, libgtk1.1-doc, libgtk1.1.11-doc, libgtk1.1.12-doc, libgtk1.1.13-doc, libgtk1.1.14-doc, libgtk1.1.15-doc, libgtk1.1.16-doc, libgtk1.1.5-doc, libgtk1.1.6-doc, libgtk1.1.7-doc, libgtk1.1.8-doc, libgtk1.1.9-doc
+Replaces: libgtk-doc, libgtk1.1-doc, libgtk1.1.11-doc, libgtk1.1.12-doc, libgtk1.1.13-doc, libgtk1.1.14-doc, libgtk1.1.15-doc, libgtk1.1.16-doc, libgtk1.1.5-doc, libgtk1.1.6-doc, libgtk1.1.9-doc
+Section: doc
+Priority: optional
+Description: Documentation for the GIMP Toolkit
+ This package contains lots of info-files, HTML docs, FAQs, and
+ other handy documentation about the GIMP Toolkit set of widgets
+ for X.
+ .
+ Install this package if you want to have lots of info about the
+ GIMP toolkit when you're programming.

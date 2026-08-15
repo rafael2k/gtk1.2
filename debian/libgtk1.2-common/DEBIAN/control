@@ -1,0 +1,17 @@
+Package: libgtk1.2-common
+Source: gtk+1.2
+Version: 1.2.10-18
+Architecture: all
+Maintainer: Akira TAGOH <tagoh@debian.org>
+Installed-Size: 515
+Replaces: libgtk1.2 (<< 1.2.10-4)
+Section: misc
+Priority: optional
+Description: Common files for the GTK+ library
+ The GIMP Toolkit is a freely available set of widgets for X.
+ GTK is easy to use, and has been implemented in such projects as
+ The GNU Image Manipulation Program (The GIMP), GNOME, a GNU
+ desktop set of utilities for X, and gzilla, a GNU web-browser.
+ .
+ This package contains the common files which the runtime libraries
+ need.

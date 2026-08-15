@@ -1,0 +1,62 @@
+gtk+1.2 (1.2.10-18) unstable; urgency=low
+
+  * GNOME team upload.
+  * Add a static list of Uploaders for the GNOME team.
+  * Update Catalan translation.
+  * Cloak k*bsd-gnu systems as gnu to enable building on GNU/k*BSD. Normal
+    updating of libtool appears to be troublesome (thanks Robert Millan;
+    closes: #195921).
+  * Patch gtk.m4 and acgtk.m4 to silence newer aclocal versions
+    (closes: #267815).
+  * Patch the file selector to do file autocompletion like every other
+    application (thanks, Matt Zimmerman, even if you don't care at all
+    only because the patch is 3 years old and everyone is using GTK2
+    anyway :) closes: #148565).
+
+ -- Jordi Mallach <jordi@debian.org>  Thu,  6 Oct 2005 11:42:08 +0200
+
+gtk+1.2 (1.2.10-17) unstable; urgency=low
+
+  * debian/control:
+    - updated the build-depends for the separated xlibs-dev.
+      (closes: Bug#241781)
+    - updated the Depends of libgtk1.2-dev for the separated xlibs-dev.
+      (closes: Bug#254694, 241507)
+
+ -- Akira TAGOH <tagoh@debian.org>  Wed, 23 Jun 2004 22:18:58 +0900
+
+gtk+1.2 (1.2.10-16) unstable; urgency=low
+
+  * updated libtool stuff. (closes: Bug#195827)
+    - acgtk.m4: moved some m4 macros from acinclude.m4.
+    - acinclude.m4: removed.
+    - configure.in: add AC_PREREQ(2.13)
+    - ltconfig: removed.
+
+ -- Akira TAGOH <tagoh@debian.org>  Thu,  5 Jun 2003 12:54:52 +0900
+
+gtk+1.2 (1.2.10-15) unstable; urgency=low
+
+  * debian/control:
+    - bumped Standards-Version to 3.5.10.0.
+    - depends on versioned libgtk1.2-common.
+    - changed the sections for libgtk1.2-dev and libgtk1.2-dbg to libdevel.
+  * debian/compat:
+    - use it instead of DH_COMPAT.
+  * debian/rules:
+    - support noopt for DEB_BUILD_OPTIONS.
+  * debian/FAQ.Debian:
+    - add xfonts-*-transcoded stuff. Thanks to Kovacs Baldvin
+      <baldvin@angel.elte.hu>
+  * debian/libgtk1.2-common.postinst:
+    - do remove the unnecessary gtkrc files. (closes: Bug#159817)
+  * gtk/Makefile.in:
+    - fix the undefined non-weak symbols. (closes: Bug#187351)
+  * gdk/gdkfont.c:
+    - fix possibly unnecessary missing fontset warning on UTF-8 locale.
+      (closes: Bug#186025)
+
+ -- Akira TAGOH <tagoh@debian.org>  Sun,  1 Jun 2003 10:59:28 +0900
+
+# Older entries have been removed from this changelog.
+# To read the complete changelog use `apt changelog libgtk1.2`.
