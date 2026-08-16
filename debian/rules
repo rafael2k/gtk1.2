@@ -175,10 +175,10 @@ binary-arch: build install
 	dh_strip -a -Nlibgtk1.2-dbg
 	dh_compress -a
 	dh_fixperms -a
-	dh_makeshlibs -plibgtk1.2 -V "libgtk1.2 (>= ${version}-4)" -l$(libpath)
+	dh_makeshlibs -plibgtk1.2 -V "libgtk1.2 (>= ${version}-4)"
 	dh_installdeb -a
 #	dh_perl -a
-	dh_shlibdeps -a
+	dh_shlibdeps -plibgtk1.2
 	dh_gencontrol -a
 	dh_md5sums -a
 	dh_builddeb -a
